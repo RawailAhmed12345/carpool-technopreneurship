@@ -58,7 +58,7 @@ export default function CareersPage() {
     {
       title: 'Product Manager',
       department: 'Product',
-      location: 'San Francisco, CA',
+      location: 'Pakistan',
       type: 'Full-time',
       description: 'Lead product strategy and development for our core features.'
     },
@@ -72,7 +72,7 @@ export default function CareersPage() {
     {
       title: 'Marketing Manager',
       department: 'Marketing',
-      location: 'New York, NY',
+      location: 'Pakistan',
       type: 'Full-time',
       description: 'Develop and execute marketing strategies to grow our user base.'
     }
