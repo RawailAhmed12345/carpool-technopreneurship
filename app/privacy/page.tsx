@@ -33,7 +33,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-gray-600 mb-8">
-            Last updated: January 2024
+            Last updated: August 2025
           </p>
 
           <div className="space-y-8">
