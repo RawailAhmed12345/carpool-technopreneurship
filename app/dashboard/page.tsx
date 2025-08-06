@@ -96,11 +96,11 @@ export default function Dashboard() {
     {
       id: '1',
       driver: {
-        name: 'Sarah Johnson',
+        name: 'Sarah',
         rating: 4.8,
         avatar: '/api/placeholder/40/40'
       },
-      from: 'Downtown',
+      from: 'Saddar',
       to: 'Airport',
       date: '2024-01-15',
       time: '08:00',
@@ -112,13 +112,13 @@ export default function Dashboard() {
     {
       id: '2',
       driver: {
-        name: 'Mike Chen',
+        name: 'Taimoor',
         rating: 4.9,
         avatar: '/api/placeholder/40/40'
       },
-      from: 'University District',
-      to: 'Shopping Mall',
-      date: '2024-01-15',
+      from: 'Tariq Road',
+      to: 'Clifton',
+      date: '2025-07-15',
       time: '14:30',
       price: 15,
       availableSeats: 2,
@@ -128,17 +128,17 @@ export default function Dashboard() {
     {
       id: '3',
       driver: {
-        name: 'Emma Davis',
+        name: 'Zohair',
         rating: 4.7,
         avatar: '/api/placeholder/40/40'
       },
-      from: 'Suburbs',
-      to: 'City Center',
+      from: 'Malir Cantt',
+      to: 'DHA',
       date: '2024-01-16',
       time: '09:15',
       price: 20,
       availableSeats: 4,
-      vehicle: 'Ford Escape 2023',
+      vehicle: 'Ford Raptor 2023',
       description: 'Daily commute to work. Prefer quiet passengers who enjoy good conversation.'
     }
   ]
