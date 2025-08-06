@@ -152,9 +152,9 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-gray-900">Address</h3>
                     <p className="text-gray-600">
-                      123 Carpool Street<br />
-                      Tech City, TC 12345<br />
-                      United States
+                      Karachi<br />
+                      Sindh<br />
+                      Pakistan
                     </p>
                   </div>
                 </div>
@@ -303,7 +303,7 @@ export default function ContactPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2025 Carpool. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>
