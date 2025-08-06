@@ -7,7 +7,7 @@ export default function PricingPage() {
   const plans = [
     {
       name: 'Free',
-      price: '$0',
+      price: 'Rs 0',
       period: 'forever',
       description: 'Perfect for occasional travelers',
       features: [
@@ -23,7 +23,7 @@ export default function PricingPage() {
     },
     {
       name: 'Premium',
-      price: '$9.99',
+      price: 'Rs 1000',
       period: 'per month',
       description: 'Best for regular travelers',
       features: [
@@ -42,7 +42,7 @@ export default function PricingPage() {
     },
     {
       name: 'Business',
-      price: '$29.99',
+      price: 'Rs 3000',
       period: 'per month',
       description: 'For companies and organizations',
       features: [
