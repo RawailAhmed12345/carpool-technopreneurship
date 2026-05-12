@@ -1,182 +1,111 @@
-# Carpool - Share Rides, Share Costs, Make Friends
+# Carpool PK — Share Rides, Share Fuel, Travel Together
 
-A modern carpooling web application that connects drivers and passengers for shared rides, focusing on companionship and cost-sharing rather than traditional taxi services.
+A full-stack carpool web app **for Pakistan**: PKR pricing, local cities (Karachi, Lahore, Islamabad, Motorway-friendly copy), Urdu taglines, and a PostgreSQL (**Neon**) database.
 
-## 🚗 Features
+## Features (working in this repo)
 
-### Core Functionality
-- **User Authentication** - Secure login and registration system
-- **Ride Posting** - Drivers can post their planned trips with details
-- **Ride Searching** - Passengers can search for available rides by location and date
-- **Real-time Matching** - Connect drivers and passengers based on routes
-- **Cost Calculation** - Automatic fuel cost splitting between passengers
-- **User Profiles** - Detailed profiles with ratings and vehicle information
-- **Real-time Chat** - Communication between matched users
+- **Authentication** — Email + password (NextAuth.js, credentials) with bcrypt-hashed passwords in Postgres  
+- **Ride board** — Search by from / to / date; browse active rides from the database  
+- **Post & manage rides** — Drivers publish route, date, time, seats, vehicle, notes; edit or delete  
+- **Requests** — Passengers request a seat; drivers **accept / reject**; seats decrement on accept  
+- **Chat** — In-app messaging between users (linked to a ride when opened from a card)  
+- **Profiles** — Phone + vehicle fields; ratings stored for future reviews  
+- **Public browsing** — Anyone can open `/dashboard` and search; sign in to post, request, or chat  
+- **Marketing pages** — Home, features, pricing, safety, help, about, contact, careers, terms, privacy  
 
-### User Experience
-- **Modern UI/UX** - Beautiful, responsive design with Tailwind CSS
-- **Mobile-First** - Optimized for mobile and desktop devices
-- **Real-time Updates** - Live notifications and status updates
-- **Safety Features** - User verification and rating system
-- **Flexible Scheduling** - Post rides in advance or find last-minute companions
+## Tech stack
 
-## 🛠️ Tech Stack
+- **Frontend**: Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS  
+- **Auth**: NextAuth.js (JWT sessions)  
+- **Database**: PostgreSQL via **Prisma ORM** (Neon-compatible connection string)  
+- **Forms / UX**: React Hook Form, React Hot Toast  
 
-- **Frontend**: Next.js 14, React 18, TypeScript
-- **Styling**: Tailwind CSS
-- **Icons**: Lucide React
-- **Forms**: React Hook Form
-- **Notifications**: React Hot Toast
-- **Maps**: React Map GL (Mapbox)
-- **Database**: Firebase (planned)
-- **Authentication**: Firebase Auth (planned)
-
-## 🚀 Getting Started
+## Getting started
 
 ### Prerequisites
-- Node.js 18+ 
-- npm or yarn
 
-### Installation
+- Node.js 18+  
+- A Neon (or any Postgres) database  
 
-1. **Clone the repository**
+### Setup
+
+1. **Clone and install**
+
    ```bash
-   git clone <repository-url>
-   cd carpool
-   ```
-
-2. **Install dependencies**
-   ```bash
+   cd carpool-app
    npm install
-   # or
-   yarn install
    ```
 
-3. **Run the development server**
+2. **Environment**
+
+   Copy `.env.example` to `.env.local` and fill in:
+
+   - `DATABASE_URL` — Neon connection string (`sslmode=require` recommended)  
+   - `NEXTAUTH_SECRET` — run `openssl rand -base64 32`  
+   - `NEXTAUTH_URL` — `http://localhost:3000` locally, or your production URL  
+
+3. **Database schema & demo data**
+
+   ```bash
+   npm run db:push    # Prisma: sync schema to Postgres (reads .env.local)
+   npm run db:seed    # Optional: demo users + sample rides
+   ```
+
+4. **Dev server**
+
    ```bash
    npm run dev
-   # or
-   yarn dev
    ```
 
-4. **Open your browser**
-   Navigate to [http://localhost:3000](http://localhost:3000)
+   Open [http://localhost:3000](http://localhost:3000). Ride board: [http://localhost:3000/dashboard](http://localhost:3000/dashboard).
 
-## 📱 Usage
+### Demo accounts (after `npm run db:seed`)
 
-### For Drivers
-1. **Register/Login** - Create an account and specify your vehicle details
-2. **Post a Ride** - Share your planned trip with departure/destination, date, time, and price
-3. **Manage Requests** - Review and accept passenger requests
-4. **Travel Together** - Enjoy the journey with new companions
+| Email                 | Password   |
+|-----------------------|------------|
+| `driver.pk@carpool.pk` | `Demo12345` |
+| `sana.pk@carpool.pk`   | `Demo12345` |
+| `passenger.pk@carpool.pk` | `Demo12345` |
 
-### For Passengers
-1. **Register/Login** - Create an account with your preferences
-2. **Search Rides** - Find available rides to your destination
-3. **Request Rides** - Send requests to drivers and coordinate details
-4. **Travel Together** - Split costs and make new friends
+## Deploy (e.g. Vercel — “go live”)
 
-## 🏗️ Project Structure
+1. Push the repo to GitHub and import the project in [Vercel](https://vercel.com).  
+2. **Environment variables** in the Vercel project:
+
+   - `DATABASE_URL` — same Neon string (pooler URL is fine)  
+   - `NEXTAUTH_SECRET` — strong random string  
+   - `NEXTAUTH_URL` — `https://your-domain.vercel.app` (exact production URL)  
+
+3. Build command: `npm run build` (already runs `prisma generate`).  
+4. After first deploy, run migrations/schema on production DB (from your machine with prod `DATABASE_URL`):
+
+   ```bash
+   npm run db:push
+   ```
+
+   Or use `prisma migrate` for versioned migrations in larger teams.
+
+## Project layout
 
 ```
-carpool/
-├── app/                    # Next.js app directory
-│   ├── globals.css        # Global styles
-│   ├── layout.tsx         # Root layout
-│   ├── page.tsx           # Landing page
-│   ├── login/             # Authentication pages
-│   ├── register/
-│   └── dashboard/         # Main app dashboard
-├── components/            # Reusable components
-├── lib/                   # Utility functions
-├── types/                 # TypeScript type definitions
-├── public/                # Static assets
-└── package.json           # Dependencies and scripts
+app/                 # Routes & UI (App Router)
+app/api/             # REST-style API (rides, auth, messages, profile)
+components/          # Shared client components (e.g. SessionProvider)
+lib/                 # Prisma client, auth config, password helpers, PKR formatting
+prisma/              # schema.prisma + seed
+types/               # NextAuth type extensions
 ```
 
-## 🎨 Design System
+## Security notes
 
-### Colors
-- **Primary**: Blue (#3B82F6) - Main brand color
-- **Secondary**: Green (#22C55E) - Success and action buttons
-- **Neutral**: Gray scale for text and backgrounds
+- Never commit `.env.local` or real database passwords.  
+- If a connection string was shared in chat or tickets, **rotate the Neon password** and update `DATABASE_URL`.  
+- This app is a solid MVP; for production hardening, add rate limiting, email verification, and HTTPS-only cookies review.
 
-### Components
-- **Cards**: Clean, elevated containers with shadows
-- **Buttons**: Consistent styling with hover states
-- **Forms**: Accessible input fields with validation
-- **Navigation**: Responsive header and tab navigation
+## License
 
-## 🔧 Configuration
-
-### Environment Variables
-Create a `.env.local` file in the root directory:
-
-```env
-# Firebase Configuration (for future implementation)
-NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_auth_domain
-NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
-
-# Mapbox Configuration (for maps)
-NEXT_PUBLIC_MAPBOX_TOKEN=your_mapbox_token
-```
-
-## 🚀 Deployment
-
-### Vercel (Recommended)
-1. Push your code to GitHub
-2. Connect your repository to Vercel
-3. Deploy automatically on push
-
-### Other Platforms
-- **Netlify**: Build command: `npm run build`, Publish directory: `.next`
-- **Railway**: Supports Next.js out of the box
-- **AWS Amplify**: Full-stack deployment solution
-
-## 🔮 Future Enhancements
-
-### Planned Features
-- **Real-time Chat** - In-app messaging between users
-- **Payment Integration** - Secure payment processing
-- **Push Notifications** - Real-time ride updates
-- **Advanced Matching** - AI-powered ride matching
-- **Safety Features** - Emergency contacts and ride tracking
-- **Social Features** - User reviews and recommendations
-
-### Technical Improvements
-- **Database Integration** - Firebase Firestore for data persistence
-- **Real-time Updates** - WebSocket connections for live updates
-- **Mobile App** - React Native version
-- **API Development** - RESTful API with proper authentication
-- **Testing** - Unit and integration tests
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Next.js Team** - For the amazing React framework
-- **Tailwind CSS** - For the utility-first CSS framework
-- **Lucide** - For the beautiful icon set
-- **React Hook Form** - For efficient form handling
-
-## 📞 Support
-
-If you have any questions or need help, please:
-- Open an issue on GitHub
-- Contact the development team
-- Check the documentation
+MIT
 
 ---
 
-**Happy Carpooling! 🚗💨** 
+**Happy carpooling — safar sath, kharcha aadha.**

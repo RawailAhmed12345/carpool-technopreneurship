@@ -1,0 +1,93 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserType {
+  DRIVER
+  PASSENGER
+  BOTH
+}
+
+enum RideStatus {
+  ACTIVE
+  COMPLETED
+  CANCELLED
+}
+
+enum RequestStatus {
+  PENDING
+  ACCEPTED
+  REJECTED
+  CANCELLED
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  firstName    String
+  lastName     String
+  phone        String
+  userType     UserType @default(BOTH)
+  vehicleInfo  String?
+  rating       Float    @default(4.9)
+  reviewCount  Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  ridesOffered Ride[]        @relation("DriverRides")
+  requests     RideRequest[]
+  sentMessages Message[]     @relation("SentMessages")
+  recvMessages Message[]     @relation("ReceivedMessages")
+}
+
+model Ride {
+  id             String     @id @default(cuid())
+  driverId       String
+  driver         User       @relation("DriverRides", fields: [driverId], references: [id], onDelete: Cascade)
+  fromLocation   String
+  toLocation     String
+  rideDate       DateTime   @db.Date
+  rideTime       String
+  pricePerPerson Int
+  seatsTotal     Int
+  seatsAvailable Int
+  vehicle        String?
+  description    String?
+  status         RideStatus @default(ACTIVE)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  requests RideRequest[]
+  messages Message[]
+}
+
+model RideRequest {
+  id          String        @id @default(cuid())
+  rideId      String
+  ride        Ride          @relation(fields: [rideId], references: [id], onDelete: Cascade)
+  passengerId String
+  passenger   User          @relation(fields: [passengerId], references: [id], onDelete: Cascade)
+  status      RequestStatus @default(PENDING)
+  createdAt   DateTime      @default(now())
+
+  @@unique([rideId, passengerId])
+}
+
+model Message {
+  id         String   @id @default(cuid())
+  rideId     String?
+  ride       Ride?    @relation(fields: [rideId], references: [id], onDelete: SetNull)
+  senderId   String
+  sender     User     @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  receiverId String
+  receiver   User     @relation("ReceivedMessages", fields: [receiverId], references: [id], onDelete: Cascade)
+  body       String
+  read       Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}

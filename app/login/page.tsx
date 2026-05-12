@@ -1,10 +1,11 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, Suspense } from 'react'
 import { useForm } from 'react-hook-form'
 import { Eye, EyeOff, Mail, Lock, Car } from 'lucide-react'
 import Link from 'next/link'
-import { useRouter } from 'next/navigation'
+import { useRouter, useSearchParams } from 'next/navigation'
+import { signIn } from 'next-auth/react'
 import toast from 'react-hot-toast'
 
 interface LoginForm {
@@ -12,11 +13,13 @@ interface LoginForm {
   password: string
 }
 
-export default function LoginPage() {
+function LoginFormInner() {
   const [showPassword, setShowPassword] = useState(false)
   const [isLoading, setIsLoading] = useState(false)
   const router = useRouter()
-  
+  const searchParams = useSearchParams()
+  const callbackUrl = searchParams.get('callbackUrl') || '/dashboard'
+
   const {
     register,
     handleSubmit,
@@ -26,45 +29,50 @@ export default function LoginPage() {
   const onSubmit = async (data: LoginForm) => {
     setIsLoading(true)
     try {
-      // Simulate API call
-      await new Promise(resolve => setTimeout(resolve, 1000))
-      
-      // For demo purposes, accept any email/password
-      toast.success('Login successful!')
-      router.push('/dashboard')
-    } catch (error) {
-      toast.error('Login failed. Please try again.')
+      const res = await signIn('credentials', {
+        email: data.email.trim().toLowerCase(),
+        password: data.password,
+        redirect: false,
+      })
+      if (res?.error) {
+        toast.error('Invalid email or password')
+        return
+      }
+      toast.success('Welcome back!')
+      router.push(callbackUrl.startsWith('/') ? callbackUrl : '/dashboard')
+      router.refresh()
+    } catch {
+      toast.error('Something went wrong')
     } finally {
       setIsLoading(false)
     }
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-pk-stripes flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-md w-full space-y-8">
         <div className="text-center">
           <div className="flex justify-center">
-            <Car className="w-12 h-12 text-primary-600" />
+            <div className="w-14 h-14 rounded-2xl bg-primary-600 flex items-center justify-center shadow-lg">
+              <Car className="w-8 h-8 text-white" />
+            </div>
           </div>
-          <h2 className="mt-6 text-3xl font-bold text-gray-900">
-            Welcome back
-          </h2>
-          <p className="mt-2 text-sm text-gray-600">
-            Sign in to your Carpool account
-          </p>
+          <h2 className="mt-6 text-3xl font-bold text-slate-900">Khush amdeed</h2>
+          <p className="mt-2 text-sm text-slate-600">Sign in to Carpool PK</p>
         </div>
 
         <div className="card">
           <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
             <div>
-              <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                Email address
+              <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-2">
+                Email
               </label>
               <div className="relative">
-                <Mail className="absolute left-3 top-3 w-5 h-5 text-gray-400" />
+                <Mail className="absolute left-3 top-3 w-5 h-5 text-primary-500" />
                 <input
                   id="email"
                   type="email"
+                  autoComplete="email"
                   {...register('email', {
                     required: 'Email is required',
                     pattern: {
@@ -73,36 +81,32 @@ export default function LoginPage() {
                     },
                   })}
                   className="input-field pl-10"
-                  placeholder="Enter your email"
+                  placeholder="you@example.com"
                 />
               </div>
-              {errors.email && (
-                <p className="mt-1 text-sm text-red-600">{errors.email.message}</p>
-              )}
+              {errors.email && <p className="mt-1 text-sm text-red-600">{errors.email.message}</p>}
             </div>
 
             <div>
-              <label htmlFor="password" className="block text-sm font-medium text-gray-700 mb-2">
+              <label htmlFor="password" className="block text-sm font-medium text-slate-700 mb-2">
                 Password
               </label>
               <div className="relative">
-                <Lock className="absolute left-3 top-3 w-5 h-5 text-gray-400" />
+                <Lock className="absolute left-3 top-3 w-5 h-5 text-primary-500" />
                 <input
                   id="password"
                   type={showPassword ? 'text' : 'password'}
+                  autoComplete="current-password"
                   {...register('password', {
                     required: 'Password is required',
-                    minLength: {
-                      value: 6,
-                      message: 'Password must be at least 6 characters',
-                    },
+                    minLength: { value: 6, message: 'At least 6 characters' },
                   })}
                   className="input-field pl-10 pr-10"
-                  placeholder="Enter your password"
+                  placeholder="••••••••"
                 />
                 <button
                   type="button"
-                  className="absolute right-3 top-3 text-gray-400 hover:text-gray-600"
+                  className="absolute right-3 top-3 text-slate-400 hover:text-slate-600"
                   onClick={() => setShowPassword(!showPassword)}
                 >
                   {showPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
@@ -114,62 +118,58 @@ export default function LoginPage() {
             </div>
 
             <div className="flex items-center justify-between">
-              <div className="flex items-center">
-                <input
-                  id="remember-me"
-                  name="remember-me"
-                  type="checkbox"
-                  className="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 rounded"
-                />
-                <label htmlFor="remember-me" className="ml-2 block text-sm text-gray-900">
-                  Remember me
-                </label>
-              </div>
-
-              <div className="text-sm">
-                <Link href="/forgot-password" className="font-medium text-primary-600 hover:text-primary-500">
-                  Forgot your password?
-                </Link>
-              </div>
+              <label className="flex items-center gap-2 text-sm text-slate-700">
+                <input type="checkbox" className="rounded border-slate-300 text-primary-600" />
+                Remember me
+              </label>
+              <Link href="/forgot-password" className="text-sm font-medium text-primary-700 hover:text-primary-800">
+                Forgot password?
+              </Link>
             </div>
 
-            <div>
-              <button
-                type="submit"
-                disabled={isLoading}
-                className="w-full btn-primary flex items-center justify-center"
+            <button
+              type="submit"
+              disabled={isLoading}
+              className="w-full btn-primary flex items-center justify-center gap-2"
+            >
+              {isLoading ? (
+                <span className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+              ) : null}
+              {isLoading ? 'Signing in…' : 'Sign in'}
+            </button>
+
+            <p className="text-center text-sm text-slate-600">
+              New here?{' '}
+              <Link
+                href={`/register?callbackUrl=${encodeURIComponent(callbackUrl)}`}
+                className="font-semibold text-primary-700 hover:text-primary-800"
               >
-                {isLoading ? (
-                  <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin mr-2" />
-                ) : null}
-                {isLoading ? 'Signing in...' : 'Sign in'}
-              </button>
-            </div>
-
-            <div className="text-center">
-              <p className="text-sm text-gray-600">
-                Don't have an account?{' '}
-                <Link href="/register" className="font-medium text-primary-600 hover:text-primary-500">
-                  Sign up
-                </Link>
-              </p>
-            </div>
+                Create an account
+              </Link>
+            </p>
           </form>
         </div>
 
-        <div className="text-center">
-          <p className="text-xs text-gray-500">
-            By signing in, you agree to our{' '}
-            <Link href="/terms" className="text-primary-600 hover:text-primary-500">
-              Terms of Service
-            </Link>{' '}
-            and{' '}
-            <Link href="/privacy" className="text-primary-600 hover:text-primary-500">
-              Privacy Policy
-            </Link>
-          </p>
-        </div>
+        <p className="text-center text-xs text-slate-500">
+          By signing in you agree to our{' '}
+          <Link href="/terms" className="text-primary-700 hover:underline">
+            Terms
+          </Link>{' '}
+          and{' '}
+          <Link href="/privacy" className="text-primary-700 hover:underline">
+            Privacy
+          </Link>
+          .
+        </p>
       </div>
     </div>
   )
-} 
+}
+
+export default function LoginPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen flex items-center justify-center">Loading…</div>}>
+      <LoginFormInner />
+    </Suspense>
+  )
+}
