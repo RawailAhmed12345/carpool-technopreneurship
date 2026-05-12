@@ -7,13 +7,13 @@ import { Providers } from '@/components/Providers'
 const inter = Inter({ subsets: ['latin'], variable: '--font-geist' })
 
 export const metadata: Metadata = {
-  title: 'Carpool PK — Safar Sath, Kharcha Aadha',
+  title: 'RIDE SYNC — Safar Sath, Kharcha Aadha',
   description:
-    'Pakistan’s friendly carpool network. Drivers post routes, passengers split fuel in PKR — Karachi, Lahore, Islamabad & beyond.',
+    'Pakistan’s friendly ride-sharing network. Drivers post routes, passengers split fuel in PKR — Karachi, Lahore, Islamabad & beyond.',
   keywords: [
-    'carpool Pakistan',
-    'ride share PKR',
-    'fuel sharing',
+    'RIDE SYNC',
+    'ride share Pakistan',
+    'PKR fuel split',
     'Karachi Lahore Islamabad commute',
   ].join(', '),
 }

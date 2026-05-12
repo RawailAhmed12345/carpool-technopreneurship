@@ -53,7 +53,7 @@ export default function CareersPage() {
       department: 'Engineering',
       location: 'Remote',
       type: 'Full-time',
-      description: 'Build beautiful, responsive user interfaces for our carpooling platform.'
+      description: 'Build beautiful, responsive user interfaces for our ride-sharing platform.'
     },
     {
       title: 'Product Manager',
@@ -86,7 +86,7 @@ export default function CareersPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -259,7 +259,7 @@ export default function CareersPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -291,7 +291,7 @@ export default function CareersPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2024 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

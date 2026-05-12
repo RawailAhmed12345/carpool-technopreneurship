@@ -1,7 +1,7 @@
 {
-  "name": "carpool-app",
+  "name": "ride-sync",
   "version": "1.0.0",
-  "description": "Pakistan-focused carpooling — share rides, split fuel, travel together",
+  "description": "RIDE SYNC — Pakistan-focused ride sharing, split fuel, travel together",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -45,7 +45,8 @@
     "seed": "tsx prisma/seed.ts"
   },
   "keywords": [
-    "carpool",
+    "ride-sync",
+    "rideshare",
     "pakistan",
     "ride-sharing",
     "neon",

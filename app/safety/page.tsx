@@ -117,7 +117,7 @@ export default function SafetyPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -289,7 +289,7 @@ export default function SafetyPage() {
             Travel with Confidence
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-            Join thousands of travelers who trust Carpool for safe and secure journeys.
+            Join thousands of travelers who trust RIDE SYNC for safe and secure journeys.
           </p>
           <Link href="/register" className="bg-white text-primary-600 font-semibold py-3 px-8 rounded-lg hover:bg-gray-100 transition-colors duration-200">
             Get Started Today
@@ -304,7 +304,7 @@ export default function SafetyPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -336,7 +336,7 @@ export default function SafetyPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2024 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

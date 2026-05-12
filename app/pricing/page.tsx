@@ -92,7 +92,7 @@ export default function PricingPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -114,7 +114,7 @@ export default function PricingPage() {
             <span className="text-primary-600"> Pricing</span>
           </h1>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Choose the perfect plan for your carpooling needs. Start free and upgrade when you're ready.
+            Choose the perfect plan for your ride-sharing needs. Start free and upgrade when you're ready.
           </p>
         </div>
       </div>
@@ -173,7 +173,7 @@ export default function PricingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Why Choose Carpool?
+              Why choose RIDE SYNC?
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               We're not just another ride-sharing app. We're building communities on wheels.
@@ -267,7 +267,7 @@ export default function PricingPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -299,7 +299,7 @@ export default function PricingPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2024 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

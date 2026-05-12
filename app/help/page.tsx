@@ -17,7 +17,7 @@ export default function HelpPage() {
     {
       icon: <Car className="w-6 h-6" />,
       title: 'Getting Started',
-      description: 'Learn how to use Carpool for the first time'
+      description: 'Learn how to use RIDE SYNC for the first time'
     },
     {
       icon: <Shield className="w-6 h-6" />,
@@ -59,7 +59,7 @@ export default function HelpPage() {
     },
     {
       question: 'How do I report a safety concern?',
-      answer: 'Use the in-app reporting feature, email us at safety@carpool.com, or call our emergency line at +1 (555) 999-8888 for immediate assistance.'
+      answer: 'Use the in-app reporting feature, email us at safety@ridesync.app, or call our emergency line at +1 (555) 999-8888 for immediate assistance.'
     }
   ]
 
@@ -71,7 +71,7 @@ export default function HelpPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -93,7 +93,7 @@ export default function HelpPage() {
             <span className="text-primary-600"> Help?</span>
           </h1>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Find answers to common questions, learn how to use Carpool, and get the support you need.
+            Find answers to common questions, learn how to use RIDE SYNC, and get the support you need.
           </p>
           
           {/* Search Bar */}
@@ -222,7 +222,7 @@ export default function HelpPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -254,7 +254,7 @@ export default function HelpPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2024 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

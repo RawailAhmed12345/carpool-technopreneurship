@@ -7,10 +7,10 @@ async function main() {
   const passwordHash = await bcrypt.hash('Demo12345', 12)
 
   const driver = await prisma.user.upsert({
-    where: { email: 'driver.pk@carpool.pk' },
+    where: { email: 'driver.demo@ridesync.app' },
     update: {},
     create: {
-      email: 'driver.pk@carpool.pk',
+      email: 'driver.demo@ridesync.app',
       passwordHash,
       firstName: 'Ahmed',
       lastName: 'Raza',
@@ -23,10 +23,10 @@ async function main() {
   })
 
   const driver2 = await prisma.user.upsert({
-    where: { email: 'sana.pk@carpool.pk' },
+    where: { email: 'sana.demo@ridesync.app' },
     update: {},
     create: {
-      email: 'sana.pk@carpool.pk',
+      email: 'sana.demo@ridesync.app',
       passwordHash,
       firstName: 'Sana',
       lastName: 'Malik',
@@ -39,10 +39,10 @@ async function main() {
   })
 
   await prisma.user.upsert({
-    where: { email: 'passenger.pk@carpool.pk' },
+    where: { email: 'passenger.demo@ridesync.app' },
     update: {},
     create: {
-      email: 'passenger.pk@carpool.pk',
+      email: 'passenger.demo@ridesync.app',
       passwordHash,
       firstName: 'Bilal',
       lastName: 'Khan',
@@ -108,9 +108,9 @@ async function main() {
   }
 
   console.log('Seed complete. Demo logins (password: Demo12345):')
-  console.log('  driver.pk@carpool.pk')
-  console.log('  sana.pk@carpool.pk')
-  console.log('  passenger.pk@carpool.pk')
+  console.log('  driver.demo@ridesync.app')
+  console.log('  sana.demo@ridesync.app')
+  console.log('  passenger.demo@ridesync.app')
 }
 
 main()

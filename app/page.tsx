@@ -51,7 +51,7 @@ export default function Home() {
                 <Car className="w-5 h-5 text-white" />
               </div>
               <div>
-                <span className="text-lg font-bold text-slate-900">Carpool PK</span>
+                <span className="text-lg font-bold text-slate-900 tracking-tight">RIDE SYNC</span>
                 <p className="text-[10px] text-primary-700 font-semibold -mt-0.5 hidden sm:block">
                   🇵🇰 Built for Pakistan
                 </p>
@@ -77,7 +77,7 @@ export default function Home() {
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
             Pakistan&apos;s friendly{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-emerald-800">
-              carpool network
+              ride sync network
             </span>
           </h1>
           <p className="text-lg text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
@@ -135,7 +135,7 @@ export default function Home() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center mb-14">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-3">Why Carpool PK?</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-3">Why RIDE SYNC?</h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             Less congestion, lower fuel bills, and real human company — from Saddar to DHA, or Lahore to Islamabad.
           </p>
@@ -176,7 +176,7 @@ export default function Home() {
             <div>
               <div className="flex items-center gap-2 mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="text-xl font-bold text-white">Carpool PK</span>
+                <span className="text-xl font-bold text-white tracking-wide">RIDE SYNC</span>
               </div>
               <p className="text-slate-400 text-sm leading-relaxed">
                 Connecting travelers for shared rides across Pakistan — responsibly and affordably.
@@ -244,7 +244,7 @@ export default function Home() {
             </div>
           </div>
           <div className="border-t border-slate-800 mt-10 pt-8 text-center text-slate-500 text-sm">
-            <p>© {new Date().getFullYear()} Carpool PK · Rawail Ahmed</p>
+            <p>© {new Date().getFullYear()} RIDE SYNC · Rawail Ahmed</p>
           </div>
         </div>
       </footer>

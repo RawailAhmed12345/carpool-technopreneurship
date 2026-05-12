@@ -12,7 +12,7 @@ export default function TermsPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -40,7 +40,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">1. Acceptance of Terms</h2>
               <p className="text-gray-600 mb-4">
-                By accessing and using the Carpool platform, you accept and agree to be bound by the terms and provision of this agreement.
+                By accessing and using the RIDE SYNC platform, you accept and agree to be bound by the terms and provision of this agreement.
               </p>
               <p className="text-gray-600">
                 If you do not agree to abide by the above, please do not use this service.
@@ -50,7 +50,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">2. Description of Service</h2>
               <p className="text-gray-600 mb-4">
-                Carpool provides a platform that connects drivers and passengers for shared rides. Our service includes:
+                RIDE SYNC provides a platform that connects drivers and passengers for shared rides. Our service includes:
               </p>
               <ul className="list-disc list-inside text-gray-600 space-y-2">
                 <li>Ride matching and coordination</li>
@@ -63,7 +63,7 @@ export default function TermsPage() {
 
             <section>
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">3. User Responsibilities</h2>
-              <p className="text-gray-600 mb-4">As a user of Carpool, you agree to:</p>
+              <p className="text-gray-600 mb-4">As a user of RIDE SYNC, you agree to:</p>
               <ul className="list-disc list-inside text-gray-600 space-y-2">
                 <li>Provide accurate and complete information</li>
                 <li>Maintain the security of your account</li>
@@ -77,7 +77,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">4. Safety and Conduct</h2>
               <p className="text-gray-600 mb-4">
-                Carpool is committed to maintaining a safe environment for all users. You agree to:
+                RIDE SYNC is committed to maintaining a safe environment for all users. You agree to:
               </p>
               <ul className="list-disc list-inside text-gray-600 space-y-2">
                 <li>Follow all traffic laws and safety regulations</li>
@@ -114,7 +114,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">7. Limitation of Liability</h2>
               <p className="text-gray-600 mb-4">
-                Carpool provides a platform for connecting users but is not responsible for:
+                RIDE SYNC provides a platform for connecting users but is not responsible for:
               </p>
               <ul className="list-disc list-inside text-gray-600 space-y-2">
                 <li>User conduct during rides</li>
@@ -151,7 +151,7 @@ export default function TermsPage() {
                 If you have any questions about these Terms of Service, please contact us:
               </p>
               <ul className="list-disc list-inside text-gray-600 space-y-2">
-                <li>Email: legal@carpool.com</li>
+                <li>Email: legal@ridesync.app</li>
                 <li>Phone: +1 (555) 123-4567</li>
                 <li>Address: Karchi,Sindh,Pakistan</li>
               </ul>
@@ -167,7 +167,7 @@ export default function TermsPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -199,7 +199,7 @@ export default function TermsPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2025 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

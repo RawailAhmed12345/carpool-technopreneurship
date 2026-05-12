@@ -20,7 +20,7 @@ export default function ContactPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -133,8 +133,8 @@ export default function ContactPage() {
                   <Mail className="w-6 h-6 text-primary-600 mt-1" />
                   <div>
                     <h3 className="font-semibold text-gray-900">Email</h3>
-                    <p className="text-gray-600">hello@carpool.com</p>
-                    <p className="text-gray-600">support@carpool.com</p>
+                    <p className="text-gray-600">hello@ridesync.app</p>
+                    <p className="text-gray-600">support@ridesync.app</p>
                   </div>
                 </div>
                 
@@ -211,7 +211,7 @@ export default function ContactPage() {
                 How do I report a safety concern?
               </h3>
               <p className="text-gray-600">
-                You can report safety concerns through the app, email us at safety@carpool.com, 
+                You can report safety concerns through the app, email us at safety@ridesync.app, 
                 or call our emergency line at +1 (555) 999-8888.
               </p>
             </div>
@@ -228,11 +228,11 @@ export default function ContactPage() {
 
             <div className="card">
               <h3 className="text-lg font-semibold text-gray-900 mb-3">
-                Can I partner with Carpool for my business?
+                Can I partner with RIDE SYNC for my business?
               </h3>
               <p className="text-gray-600">
                 Absolutely! We offer corporate partnerships and bulk booking solutions. 
-                Contact us at partnerships@carpool.com for more information.
+                Contact us at partnerships@ridesync.app for more information.
               </p>
             </div>
 
@@ -242,7 +242,7 @@ export default function ContactPage() {
               </h3>
               <p className="text-gray-600">
                 We love hearing from our users! You can provide feedback through the app, 
-                email us at feedback@carpool.com, or use the contact form above.
+                email us at feedback@ridesync.app, or use the contact form above.
               </p>
             </div>
           </div>
@@ -271,7 +271,7 @@ export default function ContactPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -303,7 +303,7 @@ export default function ContactPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2025 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

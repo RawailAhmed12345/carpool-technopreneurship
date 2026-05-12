@@ -14,7 +14,7 @@ export default function ForgotPasswordPage() {
           regain access.
         </p>
         <a
-          href="mailto:support@carpool.pk?subject=Carpool%20PK%20password%20reset"
+          href="mailto:support@ridesync.app?subject=RIDE%20SYNC%20password%20reset"
           className="btn-primary inline-flex items-center gap-2 mb-6"
         >
           <Mail className="w-5 h-5" />

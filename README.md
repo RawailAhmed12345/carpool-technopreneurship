@@ -1,6 +1,6 @@
-# Carpool PK — Share Rides, Share Fuel, Travel Together
+# RIDE SYNC — Share Rides, Share Fuel, Travel Together
 
-A full-stack carpool web app **for Pakistan**: PKR pricing, local cities (Karachi, Lahore, Islamabad, Motorway-friendly copy), Urdu taglines, and a PostgreSQL (**Neon**) database.
+A full-stack ride-sharing web app **for Pakistan** (RIDE SYNC): PKR pricing, local cities (Karachi, Lahore, Islamabad, Motorway-friendly copy), Urdu taglines, and a PostgreSQL (**Neon**) database.
 
 ## Features (working in this repo)
 
@@ -63,9 +63,9 @@ A full-stack carpool web app **for Pakistan**: PKR pricing, local cities (Karach
 
 | Email                 | Password   |
 |-----------------------|------------|
-| `driver.pk@carpool.pk` | `Demo12345` |
-| `sana.pk@carpool.pk`   | `Demo12345` |
-| `passenger.pk@carpool.pk` | `Demo12345` |
+| `driver.demo@ridesync.app` | `Demo12345` |
+| `sana.demo@ridesync.app`   | `Demo12345` |
+| `passenger.demo@ridesync.app` | `Demo12345` |
 
 ## Deploy (e.g. Vercel — “go live”)
 
@@ -108,4 +108,4 @@ MIT
 
 ---
 
-**Happy carpooling — safar sath, kharcha aadha.**
+**Happy travels with RIDE SYNC — safar sath, kharcha aadha.**

@@ -40,7 +40,7 @@ export default function AboutPage() {
     {
       year: '2025',
       title: 'Founded',
-      description: 'Carpool was born from a simple idea: what if we could make travel more social and sustainable?'
+      description: 'RIDE SYNC was born from a simple idea: what if we could make travel more social and sustainable?'
     },
     {
       year: '2025',
@@ -50,7 +50,7 @@ export default function AboutPage() {
     {
       year: '2025',
       title: 'Growing Community',
-      description: 'Thousands of users now trust Carpool for their daily journeys.'
+      description: 'Thousands of users now trust RIDE SYNC for their daily journeys.'
     },
     {
       year: '2025',
@@ -90,7 +90,7 @@ export default function AboutPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -109,7 +109,7 @@ export default function AboutPage() {
         <div className="text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
             About
-            <span className="text-primary-600"> Carpool</span>
+            <span className="text-primary-600"> RIDE SYNC</span>
           </h1>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
             We're on a mission to transform how people travel by making it more social, 
@@ -126,7 +126,7 @@ export default function AboutPage() {
               Our Mission
             </h2>
             <p className="text-lg text-gray-600 mb-6">
-              At Carpool, we believe that travel should be more than just getting from point A to point B. 
+              At RIDE SYNC, we believe that travel should be more than just getting from point A to point B. 
               It should be an opportunity to connect with others, share experiences, and build meaningful relationships.
             </p>
             <p className="text-lg text-gray-600 mb-6">
@@ -221,7 +221,7 @@ export default function AboutPage() {
               Meet Our Team
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              The passionate people behind Carpool
+              The passionate people behind RIDE SYNC
             </p>
           </div>
 
@@ -262,7 +262,7 @@ export default function AboutPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -294,7 +294,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2024 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

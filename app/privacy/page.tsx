@@ -12,7 +12,7 @@ export default function PrivacyPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -206,9 +206,9 @@ export default function PrivacyPage() {
                 If you have any questions about this Privacy Policy or our data practices, please contact us:
               </p>
               <ul className="list-disc list-inside text-gray-600 space-y-2">
-                <li>Email: privacy@carpool.com</li>
+                <li>Email: privacy@ridesync.app</li>
                 <li>Phone: +1 (555) 123-4567</li>
-                <li>Address: 123 Carpool Street, Tech City, TC 12345</li>
+                <li>Address: RIDE SYNC HQ, Block 2, Clifton, Karachi</li>
               </ul>
             </section>
           </div>
@@ -222,7 +222,7 @@ export default function PrivacyPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -254,7 +254,7 @@ export default function PrivacyPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2024 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>

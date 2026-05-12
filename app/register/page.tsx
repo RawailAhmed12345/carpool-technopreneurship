@@ -73,7 +73,7 @@ function RegisterFormInner() {
         router.push('/login')
         return
       }
-      toast.success('Account ready — welcome to Carpool PK!')
+      toast.success('Account ready — welcome to RIDE SYNC!')
       router.push(callbackUrl.startsWith('/') ? callbackUrl : '/dashboard')
       router.refresh()
     } catch {
@@ -92,7 +92,7 @@ function RegisterFormInner() {
               <Car className="w-8 h-8 text-white" />
             </div>
           </div>
-          <h2 className="mt-6 text-3xl font-bold text-slate-900">Join Carpool PK</h2>
+          <h2 className="mt-6 text-3xl font-bold text-slate-900">Join RIDE SYNC</h2>
           <p className="mt-2 text-sm text-slate-600">Share fuel costs · travel with trust</p>
         </div>
 

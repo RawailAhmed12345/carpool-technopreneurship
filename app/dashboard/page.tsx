@@ -459,7 +459,7 @@ export default function Dashboard() {
                 <Car className="w-5 h-5 text-white" />
               </div>
               <div>
-                <span className="text-lg font-bold text-slate-900 tracking-tight">Carpool PK</span>
+                <span className="text-lg font-bold text-slate-900 tracking-tight">RIDE SYNC</span>
                 <p className="text-[10px] text-primary-700 font-medium -mt-0.5 hidden sm:block">
                   Safar sath, kharcha aadha
                 </p>
@@ -1087,7 +1087,7 @@ export default function Dashboard() {
           <div className="card text-center py-16 max-w-lg mx-auto">
             <MessageCircle className="w-14 h-14 text-primary-500 mx-auto mb-4" />
             <h3 className="text-lg font-bold text-slate-900 mb-2">Sign in for chat</h3>
-            <p className="text-slate-600 text-sm mb-6">Message drivers and passengers after you join Carpool PK.</p>
+            <p className="text-slate-600 text-sm mb-6">Message drivers and passengers after you join RIDE SYNC.</p>
             <button type="button" onClick={loginRedirect} className="btn-primary">
               Sign in / Register
             </button>

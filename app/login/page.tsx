@@ -58,7 +58,7 @@ function LoginFormInner() {
             </div>
           </div>
           <h2 className="mt-6 text-3xl font-bold text-slate-900">Khush amdeed</h2>
-          <p className="mt-2 text-sm text-slate-600">Sign in to Carpool PK</p>
+          <p className="mt-2 text-sm text-slate-600">Sign in to RIDE SYNC</p>
         </div>
 
         <div className="card">

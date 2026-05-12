@@ -160,7 +160,7 @@ export default function FeaturesPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Car className="w-8 h-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Carpool</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">RIDE SYNC</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-gray-600 hover:text-gray-900">
@@ -179,10 +179,10 @@ export default function FeaturesPage() {
         <div className="text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
             Powerful Features for
-            <span className="text-primary-600"> Modern Carpooling</span>
+            <span className="text-primary-600"> Modern ride sharing</span>
           </h1>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Discover all the features that make Carpool the perfect platform for shared rides, 
+            Discover all the features that make RIDE SYNC the perfect platform for shared rides, 
             cost-sharing, and building meaningful connections on the road.
           </p>
         </div>
@@ -242,7 +242,7 @@ export default function FeaturesPage() {
             <div>
               <div className="flex items-center mb-4">
                 <Car className="w-8 h-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">Carpool</span>
+                <span className="ml-2 text-xl font-bold">RIDE SYNC</span>
               </div>
               <p className="text-gray-400">
                 Connecting travelers for shared rides and meaningful journeys.
@@ -274,7 +274,7 @@ export default function FeaturesPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Carpool. All rights reserved By Rawail Ahmed.</p>
+            <p>&copy; 2025 RIDE SYNC. All rights reserved By Rawail Ahmed.</p>
           </div>
         </div>
       </footer>
